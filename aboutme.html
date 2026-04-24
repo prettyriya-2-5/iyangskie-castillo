@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>About Me</title>
+	<link rel="stylesheet" type="text/css" href="rheastyle.css">
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</head>
+<style type="text/css">
+	.sub-menu {
+		border: 1px solid black;
+		border-collapse: collapse;
+		width: 100%;
+		table-layout: fixed;
+		height: 10vh;
+		background-color: blueviolet;
+		position: fixed;
+		text-align: center;
+		top: 55px;
+
+	}
+	.table-row td {
+		border: 1px solid black;
+	}
+	.section div {
+		min-height: 80vh;
+	}
+	#latest{
+		background-color: lightblue;
+	}
+	#birth{
+		background-color:salmon ;
+	}
+	#educ{
+		background-color: purple;
+	}
+	#skill{
+		background-color: lightgreen;
+	}
+	.section {
+		margin-top: 20vh;
+	}
+	.about {
+		display: flex;
+		justify-content: space-between;
+		padding: 90px 10%;
+		gap: 20;
+	}
+	.about-text {
+		flex: 4;
+	}
+	.about-image {
+		flex: 4;
+		width: 300px;
+	}
+	.about-image img {
+		height: 70%;
+		border-radius: 30%;
+		box-shadow: 3px 3px 5px rgba(0,0,0,0.5);
+		width: 400px;
+	}
+	#latest, #birth, #educ, #skill {
+		scroll-margin-top:  20vh;
+	}
+	.skill-cont {
+		display: flex;
+		justify-content: space-evenly;
+	}
+
+	#educ img{
+		height: 540px;
+		width: 100%;
+		object-fit: cover;
+	}
+
+</style> 
+<body>
+<header style="font-size: 2rem;">
+	<ul class="main-nav">
+		<li> <a href=""> My Portfolio </a></li>
+    	<li> <a href=""> <img src="riya.jpeg"> </a></li>
+    	<li> <a href="index.html"> Home Page </a> </li>
+    	<li> <a href="aboutme.html"> About Me </a> </li>
+    	<li> <a href="contacts.html"> Contacts </a> </li>
+    	<li> <a href="profile.html"> Profile </a> </li>
+	</ul>
+	
+</header>
+<table class="sub-menu">
+	<tr class="table-row">
+		<td> <a href="#latest">Latest Updates</a> </td>
+		<td> <a href="#birth">Birthday</a> </td>
+		<td> <a href="#educ">Educational Background</a> </td>
+		<td> <a href="#skill">Skills</a> </td>
+	</tr>
+</table>
+<div class="section">
+	<div id="latest" class="about">
+		<section class="about-text">
+			<h1>LATEST UPDATES</h1>
+			<p>"Welcome to Rhea's Wattpad Bookstore a place where stories, romance, and imagination come to life". A passionate reader who loves sharing Wattpad stories and helping others discover amazing books. If you're a fan of romance. or trending wattpad stories, this is the perfect place for you! I'll be offering affordable and high-quality printed books that you can collect, read anytime, and treasure forever.<br> "Turn your favorite Wattpad Stories into something you can touch, keep, and love forever."
+		</p>
+			<p></p>
+		</section>
+		<section class="about-image">
+			<img src="iyang.jpg" alt="this is me">	
+		</section>
+	</div>
+	<div id="birth">Birthday
+
+        <title>MY BIRTH MONTH</title>
+        <body>
+        <style type="text/css">
+            th{
+                color:black;
+                background-color: violet;
+                font-size: 28px;
+            }
+            table {              
+                margin: 10px auto;
+                width: 50%;
+                height: 20vh;
+                text-align: center;
+        }
+        th,td{
+            padding: 19px;
+            text-align: center;
+            border:3px solid black;
+        }
+
+        th{
+        	background-color: hotpink;
+        }
+
+        .popup {
+		display: none;
+		position: fixed;
+		top: 0;
+		left: 0;
+		width: 100%;
+		height: 100%;
+		background: rgba(0,0,0,0.7);
+		justify-content: center;
+		align-items: center;
+
+		}
+
+		.popup-content {
+		background: lightblue;
+		padding: 20px;
+		text-align: center;
+		border-radius: 10px	;
+		}
+
+		.popup-content img {
+		width: 20vw;
+		height: 40vh;
+		border-radius: 50px;
+		text-align: center;
+		}
+
+		.bday {
+			cursor: pointer;
+			font-weight: bold;
+			color: red;
+			font-weight: bold;
+
+	}
+        li{
+    list-style: none;
+    padding: 10px;
+    height: 75px;
+
+}
+li img{
+    height: 80%
+    text-align: center;
+}
+ul {
+    display: flex;
+    justify-content: flex-end;
+    text-align: center;
+}
+a {
+    text-decoration: none;
+    color: black;
+    font-size: 30px;
+    text-align: center;
+}
+nav {
+    background-color: ;
+    box-shadow: rgba(128,128 ,9, 1.0);
+    text-align: center;
+}
+
+a:hover{
+	color: violet;
+
+}
+
+h1{
+    color: black;
+    text-align: center;
+    font-size: 36px;
+    background-size: 30;
+*{
+    margin: 0;
+}
+
+	 </style>
+    <body>
+    </nav>
+            <h1>JUNE 24	</h1>
+            <table>
+                <tr>
+                    <th>SUN</th>
+                    <th>MON</th>
+                    <th>TUE</th>
+                    <th>WED</th>
+                    <th>THU</th>
+                    <th>FRI</th>
+                    <th>SAT</th>
+                
+                </tr>
+                <tr>
+                    <th></th>
+                    <th>1</th>
+                    <th>2</th>
+                    <th>3</th>
+                    <th>4</th>
+                    <th>5</th>
+                    <th>6</th>
+
+                </tr>
+
+                 <tr>
+                    <th>7</th>
+                    <th>8</th>
+                    <th>9</th>	
+                    <th>10</th>
+                    <th>11</th>
+                    <th>12</th>
+                    <th>13</th>
+                </tr>
+              <tr>
+                    <th>14</th>
+                    <th>15</th>
+                    <th>16</th>
+                    <th>17</th>
+                    <th>18</th>
+                    <th>19</th>
+                    <th>20</th>
+                </tr>
+                
+              <tr>  
+                    <th>21</th>
+                    <th>22</th>
+                    <th>23</th>
+                   <th class="bday" onclick="showBirthday()"
+                   style="cursor:pointer; color:greenyellow;">24</th>
+                    <th>25</th>
+                    <th>26</th>
+                    <th>27</th>
+                </tr>
+                 <tr>
+                    <th>28</th>
+                    <th>29</th>
+                    <th>30</th> 
+                    <th></th>
+                    <th></th>
+                    <th></th>
+                    <th></th>
+                </tr>
+            </table>
+             <div id="birthdayPopup" class="popup">
+            	<div class="popup-content">
+            		<h1> HAPPY BIRTHDAY iyang!!<br>"Your dreams matter to God,<br>Trust his plan."<br>
+            		"keep believing & never give up."</h1>
+            		<img src="iyangskie.jpg" alt="birthday">
+            		<br><br>
+            		<button
+            		onclick="closeBirthday()">Close</button>
+            	</div>
+            </div>
+
+            <audio id="bdayMusic" src="birthday girl.mp3"></audio>
+            <script>
+            function showBirthday() {
+
+            	document.getElementById("birthdayPopup").style.display = "flex";
+            	document.getElementById("bdayMusic").play();
+
+            }
+
+            function closeBirthday() {
+            	document.getElementById("birthdayPopup").style.display ="none";
+            	document.getElementById("bdayMusic").pause();
+            	document.getElementById("bdayMusic").currentTime= 0;
+}
+</script>
+	</head>	
+    </body>
+	<div id="educ">
+		<div id="carouselExample" class="carousel slide">
+  <div class="carousel-inner text-center">
+    <div class="carousel-item active ">
+    <a href="Elem.html">
+     <img src="elementary.png" class="carousel-img"> 
+     <p class="carousel-text"> Pimpila Elementary School</p>
+ </a>
+	</div>
+    <div class="carousel-item">
+    	<a href="highschool.html">
+     <img src="highschool.png" class="carousel-img">
+     <p class="carousel-text"> DAVID M. PUZON MEMORIAL NATIONAL HIGH SCHOOL</p>
+ </a>
+      </div>
+       <div class="carousel-item">
+    	<a href="College.html"> 
+     <img src="college.jpg" class="carousel-img">
+     <p class="carousel-text"> APAYAO STATE COLLEGE </p>
+ </a>
+      </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+	</div>
+	<div id="skill">
+		<div class="container mt-4">
+  <div class="row g-3 justify-content-center">
+    <div class="col-6 col-md-3 d-flex justify-content-center">
+      <div class="card skill-card text-center">
+        <img src="badmint.jpg" alt="">
+        <p>PLAYING BADMINTON</p>
+      </div>
+    </div>
+    <div class="col-6 col-md-3 d-flex justify-content-center">
+      <div class="card skill-card text-center">
+        <img src="draw.jpg" alt="">
+        <p>DRAWING<p6>
+      </div>
+    </div>
+    <div class="col-6 col-md-3 d-flex justify-content-center">
+      <div class="card skill-card text-center">
+        <img src="DANCE.jpeg" alt="">
+        <p>DANCING</p>
+      </div>
+    </div>
+    <div class="col-6 col-md-3 d-flex justify-content-center">
+      <div class="card skill-card text-center">
+        <img src="painting.jpg" alt="">
+        <p>PAINTING</p>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+</body>
+</html>

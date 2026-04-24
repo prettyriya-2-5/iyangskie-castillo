@@ -1,0 +1,144 @@
+.main-nav {
+	list-style: none;
+	display: flex;
+	height: 10vh;
+	align-items: center;
+	margin: 0;
+	padding: 15px;
+	position: fixed;
+	top: 0;
+	z-index: 1000;
+	width: 100%;
+	gap: 0px;
+	justify-content: center;
+
+}
+.main-nav a, .sub-menu a {
+	text-decoration: none;
+	color: black;
+	transition: ;
+	
+}
+li {
+	margin-right: 2%;
+	margin-left: 2%;
+}
+
+ .main-nav img {
+	height: 5vh;
+	border-radius: 60%;
+	width: 7.5vh;
+
+}
+ul li:first-child {
+	margin-left: 0;
+	margin-right: auto;
+
+}
+
+body {
+    margin: 0; 
+    color: black;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+  background-color: hotpink;
+  height: 10vh;
+  padding: 0;
+  margin: 0;
+	text-align: center;
+	position: fixed;
+	z-index: 1000;
+	width: 100%;
+	top: 0;
+}
+
+body {
+    	margin: 0; 
+    	color: black;
+    	min-height: 100vh;
+    	display: flex;
+    	flex-direction: column;
+
+	}
+	header {
+    	background-color: hotpink;
+   		height: 10vh;
+   	 	padding: 5px;
+		text-align: center;
+	}
+	html{
+		scroll-behavior: smooth;
+	}
+		section img {
+			height: 30%;
+
+	}
+	.section{
+		margin-top: 100px;
+	}
+
+	.carousel-inner {
+		height: 550px;
+	}
+
+	.carousel-item {
+		height: 500px;	
+		display: none;
+		flex-direction: column;
+		justify-content: center;
+		align-items: center;
+		position: relative;
+	}
+	.carousel-img {
+		width: 1000px;
+		height: 450px;
+		object-fit: cover;
+		border-radius: 1px;
+
+	}
+	.carousel-text {
+		font-size: 15px;
+		width: 20%;
+		margin-top: 0px;
+		text-align: center;
+
+	}
+	.section {
+		margin-top: 15vh;
+	}
+	#educ {
+	position: relative;
+	z-index: 1;
+	padding-top: 1px;		
+	}
+
+	#skill {
+  text-align: center;
+  margin-top:90px;
+  font-family: Arial, sans-serif;
+}
+.skill-card img {
+height: 200px;
+object-fit: cover;
+margin: auto;
+}
+.skill-card {
+	margin-bottom: 5px;
+	transition: 0.3s;	
+	height: 10vh;
+	width: 300px;
+
+}
+.skill-card:hover {
+	transform: scale(1.05);
+}
+.skill-card p {
+	font-size: 25px;
+	height: 25vh;
+}
+
+
